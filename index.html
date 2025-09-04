@@ -2,7 +2,7 @@
 <html>
 <head>
   <meta charset="utf-8" />
-  <title>archeo2.db browser</title>
+  <title>officebooks.db browser</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <style>
     :root { --pad: 12px; }
@@ -41,7 +41,7 @@
 </head>
 <body>
   <header>
-    <h1 style="margin:0;">archeo2.db</h1>
+    <h1 style="margin:0;">officebooks.db</h1>
     <div id="status">Loading…</div>
   </header>
 
@@ -85,7 +85,7 @@
   <!-- sql.js: defines global initSqlJs -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.11.0/sql-wasm.js"></script>
   <script>
-  const DB_URL = "https://raw.githubusercontent.com/bpenprase/archeobooks/main/archeo2.db";
+  const DB_URL = "https://raw.githubusercontent.com/bpenprase/officebooks/main/officebooks.db";
   const ROW_LIMIT = 500;
   document.getElementById('limitSpan').textContent = ROW_LIMIT;
 
